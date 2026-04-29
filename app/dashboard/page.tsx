@@ -36,7 +36,7 @@ export default function DashboardPage() {
 
   // Redirect if unauthenticated
   useEffect(() => {
-    if (!isPending && !session?.user) router.push("/");
+    if (!isPending && !session?.user) router.push("/login");
   }, [isPending, session, router]);
 
   const fetchTasks = useCallback(async () => {

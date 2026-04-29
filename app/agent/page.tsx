@@ -34,7 +34,7 @@ export default function AgentPage() {
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
-    if (!isPending && !session?.user) router.push("/");
+    if (!isPending && !session?.user) router.push("/login");
   }, [isPending, session, router]);
 
   useEffect(() => {

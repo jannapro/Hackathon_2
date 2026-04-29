@@ -448,6 +448,9 @@ html:not(.dark) .chat-panel {
 /* Hamburger — hidden on desktop */
 .hamburger-btn { display: none; }
 
+/* Landing page desktop nav links — hidden on mobile */
+.landing-nav-desktop { display: flex; }
+
 /* Sidebar overlay — hidden on desktop */
 .sidebar-overlay { display: none; }
 
@@ -557,4 +560,7 @@ html:not(.dark) .chat-panel {
   .filter-tabs {
     flex-wrap: wrap;
   }
+
+  /* Hide landing nav links on mobile (replaced by hamburger menu) */
+  .landing-nav-desktop { display: none; }
 }
